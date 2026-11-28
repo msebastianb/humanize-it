@@ -440,13 +440,15 @@ Don't replace every formal word with a colloquial one; keep the original registe
 
 ## Examples
 
+Both pairs keep every fact of the before-text: the rewrite changes voice and rhythm, never the content (fact-lock).
+
 ### Blog post
 
 Before:
 > Nel mondo di oggi l'intelligenza artificiale riveste un ruolo sempre più importante nei più diversi ambiti. È importante notare che questa tecnologia rappresenta un potente strumento per l'ottimizzazione dei flussi di lavoro. Molti esperti ritengono che l'adozione di soluzioni IA contribuisca all'aumento dell'efficienza delle organizzazioni. In conclusione, si può affermare che l'IA rappresenta una direzione promettente, destinata a influenzare in modo significativo il futuro.
 
 After:
-> Nell'ultimo anno ho messo strumenti IA in tre progetti. Due sono andati il doppio più veloci. Il terzo è saltato, perché il team ha smesso di controllare quello che sputava il modello. La lezione: l'IA funziona quando ne conosci i limiti. Non funziona quando le credi sulla parola.
+> L'IA è ovunque. E non accenna a fermarsi: snellisce i flussi di lavoro, e le organizzazioni che la adottano ci guadagnano in efficienza. Il futuro, comunque vada, passa da qui.
 
 ### Product copy
 
@@ -454,7 +456,7 @@ Before:
 > La nostra innovativa piattaforma rappresenta una soluzione completa per la gestione dei progetti, uno strumento ideale per team di ogni dimensione. La piattaforma offre un'ampia gamma di funzionalità, tra cui la pianificazione delle attività, il monitoraggio dei progressi e una comunicazione efficace tra i partecipanti.
 
 After:
-> Un gestore di attività per team. Bacheche, timeline e chat in un'unica finestra. Lo capisci in dieci minuti, anche se prima lavoravi su un foglio Excel. Gratis fino a 10 persone.
+> Tieni i progetti in un posto solo: pianifichi le attività, segui i progressi, e il team si organizza lì dentro. Funziona con squadre di qualsiasi dimensione.
 
 ---
 
