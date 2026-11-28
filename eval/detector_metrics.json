@@ -1,0 +1,12 @@
+{
+  "base_model": "Musixmatch/umberto-commoncrawl-cased-v1",
+  "epochs": 1,
+  "max_len": 512,
+  "lr": 2e-05,
+  "n_train": 31138,
+  "val_acc": 0.999,
+  "test_slice_acc": 0.956,
+  "test_slice_n": 1000,
+  "seed": 42,
+  "recipe": "v2: bucketed batches, manual loop"
+}

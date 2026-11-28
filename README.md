@@ -54,6 +54,10 @@ skills/humanize-it/
 
 *Scanner: 2 hard bans, CLEANLINESS 51/100 → 0 bans, 100/100. Same facts, different voice.*
 
+## Evaluation
+
+A small PoC evaluation against the official DeSegMa-IT benchmark data is in [eval/RESULTS.md](eval/RESULTS.md): a detector trained on the official training set, two official test texts humanized, honest null result.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).

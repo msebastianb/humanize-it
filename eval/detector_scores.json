@@ -1,0 +1,18 @@
+{
+  "text1_raw.txt": {
+    "p_machine": 0.9997,
+    "predicted": "machine"
+  },
+  "text1_humanized.txt": {
+    "p_machine": 0.9995,
+    "predicted": "machine"
+  },
+  "text2_raw.txt": {
+    "p_machine": 0.9997,
+    "predicted": "machine"
+  },
+  "text2_humanized.txt": {
+    "p_machine": 0.9996,
+    "predicted": "machine"
+  }
+}
