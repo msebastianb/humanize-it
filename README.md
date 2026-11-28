@@ -5,7 +5,7 @@ An agent skill (**Hermes Agent**, Claude Code, Cursor, Codex, anything that read
 ## What you get
 
 - **52 patterns** across 12 categories: burocratese and nominal style, English calques and translationese, the overused copula «è», pro-drop violations, false friends, information rhythm and density, 2025-2026 fingerprints (ragged meditative sentences, pseudo-Socratic Q&A chains, decorative emoji, pseudo-therapeutic register).
-- **15 hard bans**: «non solo... ma anche», «Nel mondo di oggi», «riveste un ruolo cruciale», «È importante notare che», the em-dash, and more.
+- **15 hard bans**: «non solo... ma anche», «Nel mondo di oggi», «gioca un ruolo cruciale», «È importante notare che», the em-dash, and more.
 - **Living-Italian layer**: intercalari, ci/ne clitics, left dislocation, litote and antifrasi irony.
 - **3 modes**: full rewrite, audit (diagnosis only), targeted fix.
 - **Fact-lock**: source facts are never altered; no invented details.
@@ -47,10 +47,12 @@ skills/humanize-it/
 ## Quick example
 
 **Before:**
-> Nel mondo di oggi l'IA riveste un ruolo cruciale. È importante notare che rappresenta un potente strumento per l'ottimizzazione dei flussi di lavoro.
+> Nel mondo di oggi l'intelligenza artificiale gioca un ruolo cruciale. È importante notare che rappresenta un potente strumento per l'ottimizzazione dei flussi di lavoro — non solo riduce i tempi, ma anche gli errori. In conclusione, le aziende che la adottano ottengono un vantaggio competitivo.
 
 **After:**
-> Nell'ultimo anno ho messo strumenti IA in tre progetti. Due sono andati il doppio più veloci; il terzo è saltato, perché nessuno controllava più quello che scriveva il modello.
+> L'IA conta, ormai. Snellisce i flussi di lavoro: i tempi si accorciano, gli errori calano. Le aziende che la adottano, il vantaggio se lo prendono.
+
+*Scanner: 6 hard bans, CLEANLINESS 33/100 → 0 hard bans, 100/100. Same facts, different voice.*
 
 ## License
 
