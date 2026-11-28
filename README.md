@@ -47,12 +47,12 @@ skills/humanize-it/
 ## Quick example
 
 **Before:**
-> Nel mondo di oggi l'intelligenza artificiale gioca un ruolo cruciale. È importante notare che rappresenta un potente strumento per l'ottimizzazione dei flussi di lavoro — non solo riduce i tempi, ma anche gli errori. In conclusione, le aziende che la adottano ottengono un vantaggio competitivo.
+> L'intelligenza artificiale sta trasformando il mondo del lavoro. Grazie alla capacità di analizzare grandi quantità di dati, questa tecnologia può supportare le organizzazioni nell'ottimizzazione dei processi e nel miglioramento dell'efficienza. Secondo diversi esperti, la sua adozione non solo contribuisce alla crescita della produttività, ma anche allo sviluppo di nuove competenze. In un panorama in continua evoluzione, la formazione gioca un ruolo fondamentale per coglierne le opportunità.
 
 **After:**
-> L'IA conta, ormai. Snellisce i flussi di lavoro: i tempi si accorciano, gli errori calano. Le aziende che la adottano, il vantaggio se lo prendono.
+> L'IA cambia il lavoro. Legge montagne di dati e aiuta le aziende a snellire i processi e a guadagnare in efficienza. A quanto pare porta anche più produttività e competenze nuove. E in un mondo che corre, il pezzo che conta è la formazione: le occasioni non si prendono da sole.
 
-*Scanner: 6 hard bans, CLEANLINESS 33/100 → 0 hard bans, 100/100. Same facts, different voice.*
+*Scanner: 2 hard bans, CLEANLINESS 51/100 → 0 bans, 100/100. Same facts, different voice.*
 
 ## License
 
