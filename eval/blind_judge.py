@@ -6,13 +6,15 @@ on port 8020). Each pair is presented in both orders (A/B and B/A) to control
 for position bias; the mapping back to raw/humanized happens after parsing.
 
 Usage:
-    python3 blind_judge.py raw.txt humanized.txt [--base-url URL] [--model M] [--runs 2]
+    python3 blind_judge.py raw.txt humanized.txt [--base-url URL] [--model M] [--runs 2] [--cmd 'copilot -p --silent']
 """
 from __future__ import annotations
 
 import argparse
 import json
 import re
+import shlex
+import subprocess
 import sys
 import urllib.request
 from pathlib import Path
@@ -57,8 +59,34 @@ def call(base_url: str, model: str, prompt: str, temperature: float = 0.0) -> tu
     return (content or reasoning), ch.get("finish_reason", "?")
 
 
-def judge_once(base_url: str, model: str, text_a: str, text_b: str, tag: str) -> dict:
-    out, finish = call(base_url, model, PROMPT.format(a=text_a, b=text_b))
+def call_via_cmd(cmd: str, prompt: str) -> tuple[str, str]:
+    """Run an external judge CLI with the prompt as last argument (e.g. GitHub
+    Copilot CLI: `copilot -p --silent`). JSON-wrapped output is unwrapped when
+    detected."""
+    argv = shlex.split(cmd) + [prompt]
+    p = subprocess.run(argv, capture_output=True, text=True, timeout=900)
+    out = (p.stdout or "").strip()
+    finish = "cli"
+    if out.startswith("{"):
+        try:
+            data = json.loads(out)
+            if isinstance(data, dict) and "result" in data:
+                model = ",".join((data.get("modelUsage") or {}).keys())
+                finish = f"cli:{model}" if model else "cli"
+                out = str(data.get("result") or "")
+        except Exception:
+            pass
+    if not out and p.stderr:
+        out = p.stderr.strip()
+    return out, finish
+
+
+def judge_once(base_url: str, model: str, text_a: str, text_b: str, tag: str, cmd: str | None = None) -> dict:
+    prompt = PROMPT.format(a=text_a, b=text_b)
+    if cmd:
+        out, finish = call_via_cmd(cmd, prompt)
+    else:
+        out, finish = call(base_url, model, prompt)
     m = re.search(r"SCELTA\s*:?\s*\**\s*([AB])\b", out, re.IGNORECASE)
     motivo = ""
     mm = re.search(r"MOTIVO:\s*(.+)", out, re.IGNORECASE | re.DOTALL)
@@ -80,6 +108,7 @@ def main() -> int:
     ap.add_argument("--base-url", default="http://127.0.0.1:8020/v1")
     ap.add_argument("--model", default="Inkling-2-Mini-UD-Q4_K_XL")
     ap.add_argument("--runs", type=int, default=2, help="runs per order")
+    ap.add_argument("--cmd", default=None, help="external judge CLI; the prompt is appended as last argument")
     args = ap.parse_args()
 
     raw = Path(args.raw).read_text(encoding="utf-8")
@@ -90,10 +119,10 @@ def main() -> int:
     tally_hum = tally_raw = 0
     for i in range(args.runs):
         # order 1: A=raw, B=humanized  -> SCELTA B means humanized preferred
-        r1 = judge_once(args.base_url, args.model, raw, hum, f"{name} run{i+1} A=raw/B=hum")
+        r1 = judge_once(args.base_url, args.model, raw, hum, f"{name} run{i+1} A=raw/B=hum", cmd=args.cmd)
         results.append(r1)
         # order 2: A=humanized, B=raw  -> SCELTA A means humanized preferred
-        r2 = judge_once(args.base_url, args.model, hum, raw, f"{name} run{i+1} A=hum/B=raw")
+        r2 = judge_once(args.base_url, args.model, hum, raw, f"{name} run{i+1} A=hum/B=raw", cmd=args.cmd)
         results.append(r2)
         if r1["choice"] == "B":
             tally_hum += 1

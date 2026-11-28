@@ -16,7 +16,8 @@
         "finish": "stop",
         "raw": "SCELTA: A\nMOTIVO: A suona più naturale: ha un ritmo più serrato e idiomatico (\"Peccato che\", \"salotto\", \"palcoscenico\"), con frasi brevi che alternano tono polemico e riflessivo. B è più lenta e iper-formale, con perifrasi ridondanti (\"in termini di\", \"di significato e potenziale rilevanza scientifica\") e un finale stonato (\"postazione\")."
       }
-    ]
+    ],
+    "judge": "Inkling-2-Mini-UD-Q4_K_XL (:8020)"
   },
   {
     "pair": "text2_humanized",
@@ -35,6 +36,47 @@
         "finish": "stop",
         "raw": "SCELTA: A\nMOTIVO: Il testo A ha un ritmo più serrato e idiomatico, con cadenze da giornalista (\"da una parte... dall'altra\", \"La storia insegna\") che scorrono con naturalezza. Il testo B, pur corretto, suona più costruito e prudente, con formule come \"ecco la questione centrale\", \"quantomeno cauto\" e \"nel contesto italiano\" che lo rendono meno umano."
       }
-    ]
+    ],
+    "judge": "Inkling-2-Mini-UD-Q4_K_XL (:8020)"
+  },
+  {
+    "pair": "text1_humanized",
+    "results": [
+      {
+        "tag": "text1_humanized run1 A=raw/B=hum",
+        "choice": "B",
+        "motivo": "B ha un ritmo più vario e incisivo, con frasi brevi e scelte lessicali vivaci come \"ne abbiano fatto un circo\", \"dal suo salotto\" e \"palcoscenico per un selfie\", tipiche di un editorialista vero. A è più prolisso e burocratico (\"in termini di\", \"potenziale rilevanza scientifica\", \"postazione per un selfie\") e contiene un errore di concordanza (\"chi... studiano\"). In più, A finisce senza il punto f",
+        "finish": "cli",
+        "raw": "SCELTA: B\nMOTIVO: B ha un ritmo più vario e incisivo, con frasi brevi e scelte lessicali vivaci come \"ne abbiano fatto un circo\", \"dal suo salotto\" e \"palcoscenico per un selfie\", tipiche di un editorialista vero. A è più prolisso e burocratico (\"in termini di\", \"potenziale rilevanza scientifica\", \"postazione per un selfie\") e contiene un errore di concordanza (\"chi... studiano\"). In più, A finisce senza il punto finale."
+      },
+      {
+        "tag": "text1_humanized run1 A=hum/B=raw",
+        "choice": "A",
+        "motivo": "Il testo A ha un ritmo più vario, con frasi brevi e taglienti (\"Non l'ennesimo palcoscenico per un selfie\") che ricordano la penna di un editorialista vero. B è più prolisso e pieno di formule burocratiche come \"in termini di\", \"significato e potenziale rilevanza scientifica\" e \"sollecitare un uso\". Ha anche alcune sviste, come \"chi... studiano\", \"postazione per un selfie\" e il punto finale mancan",
+        "finish": "cli",
+        "raw": "SCELTA: A\nMOTIVO: Il testo A ha un ritmo più vario, con frasi brevi e taglienti (\"Non l'ennesimo palcoscenico per un selfie\") che ricordano la penna di un editorialista vero. B è più prolisso e pieno di formule burocratiche come \"in termini di\", \"significato e potenziale rilevanza scientifica\" e \"sollecitare un uso\". Ha anche alcune sviste, come \"chi... studiano\", \"postazione per un selfie\" e il punto finale mancante."
+      }
+    ],
+    "judge": "copilot claude-opus-5.5 (headless)"
+  },
+  {
+    "pair": "text2_humanized",
+    "results": [
+      {
+        "tag": "text2_humanized run1 A=raw/B=hum",
+        "choice": "B",
+        "motivo": "B ha un ritmo più asciutto e giornalistico: frasi come \"La storia insegna:\" o \"promesse roboanti a parte\" suonano spontanee e vanno dritte al punto. A si appesantisce con formule di riempimento (\"non è tanto… quanto\", \"ma ecco la questione centrale\", \"soprattutto\") e con qualche scivolone, come \"guardando al telegiornale\". Nel complesso A ha più l'aria di un testo generato, mentre B sembra rifinit",
+        "finish": "cli",
+        "raw": "SCELTA: B\nMOTIVO: B ha un ritmo più asciutto e giornalistico: frasi come \"La storia insegna:\" o \"promesse roboanti a parte\" suonano spontanee e vanno dritte al punto. A si appesantisce con formule di riempimento (\"non è tanto… quanto\", \"ma ecco la questione centrale\", \"soprattutto\") e con qualche scivolone, come \"guardando al telegiornale\". Nel complesso A ha più l'aria di un testo generato, mentre B sembra rifinito da una mano editoriale."
+      },
+      {
+        "tag": "text2_humanized run1 A=hum/B=raw",
+        "choice": "A",
+        "motivo": "Il testo A ha un ritmo più asciutto e giornalistico. Usa frasi brevi e incisive come \"La storia insegna:\" e \"Il nodo è un altro\", e non si appesantisce con riempitivi. Il testo B è più ridondante: \"arco temporale\", \"nel contesto italiano\", \"quantomeno\", \"soprattutto\", \"capacità individuali\" e \"indubbio carisma\" sembrano aggiunti per gonfiare la prosa. B contiene anche costruzioni un po' sgrammatic",
+        "finish": "cli",
+        "raw": "SCELTA: A\nMOTIVO: Il testo A ha un ritmo più asciutto e giornalistico. Usa frasi brevi e incisive come \"La storia insegna:\" e \"Il nodo è un altro\", e non si appesantisce con riempitivi. Il testo B è più ridondante: \"arco temporale\", \"nel contesto italiano\", \"quantomeno\", \"soprattutto\", \"capacità individuali\" e \"indubbio carisma\" sembrano aggiunti per gonfiare la prosa. B contiene anche costruzioni un po' sgrammaticate, come \"quando si profetizza... è spesso preludio\", e lo scivolone \"guardando al telegiornale\"."
+      }
+    ],
+    "judge": "copilot claude-opus-5.5 (headless)"
   }
 ]
