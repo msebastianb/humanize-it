@@ -22,6 +22,8 @@ Il testo italiano da controllare...
 EOF
 ```
 
+Compare two versions of the same text, axis by axis: `python3 skills/humanize-it/scripts/compare.py a.txt b.txt`.
+
 It prints a `CLEANLINESS: N/100` score (85+ clean, 60-84 targeted edit, below 60 rewrite). The exit code is non-zero when hard bans are found: handy for pre-commit or CI.
 
 ## Install

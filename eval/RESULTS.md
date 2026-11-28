@@ -27,6 +27,14 @@
 - This is consistent with the skill's own thesis: removing marker checklists is not enough — detection is statistical and adversarial, and the skill is a quality tool, not an evasion tool.
 - **Limitations**: N=2; PoC detector (single-pass recipe, not the winning system); probabilities are saturated (0.0002 differences are noise). Quantifying any real effect would need the full test set, a deeper rewrite pass, and multiple detectors (e.g., Pangram, an industrial participant in DeSegMa-IT).
 
+## Comparative check: blind A/B, local judge
+
+Complementary to the detector (which answers "machine or human"), a blind pairwise test: a local LLM judge (Inkling-2-Mini Q4, endpoint on port 8020) was shown the same content in both slots and asked which version reads more naturally, as if written by a person. The pair order is swapped between runs; the judge does not know which version is the rewrite.
+
+Result: **the humanized version was preferred in 4/4 judgments** (both pairs, both orders), citing idiomatic turns and rhythmic alternation ("ne abbiano fatto un circo", "Peccato che", "cadenze da giornalista") against the raw version's "iper-formale, perifrasi ridondanti", "più costruito e prudente". Raw model outputs: `blind_judge_results.json`.
+
+The two instruments answer different questions: the rewrite improves how the text reads (judge) without changing the statistical trace a trained detector picks up (detector). Directional, not statistical: single judge model, N=2.
+
 ## Reproduce
 
 - Data: official DeSegMa-IT SubTask A ([site](https://desegma.github.io/), [overview paper](https://aclanthology.org/2026.evalita-1.5.pdf))

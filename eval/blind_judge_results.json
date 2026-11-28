@@ -1,0 +1,40 @@
+[
+  {
+    "pair": "text1_humanized",
+    "results": [
+      {
+        "tag": "text1_humanized run1 A=raw/B=hum",
+        "choice": "B",
+        "motivo": "Il testo B scorre in modo più colloquiale e idiomatico (\"ne abbiano fatto un circo\", \"dal suo salotto\", \"palcoscenico per un selfie\"), con un ritmo che alterna frasi",
+        "finish": "length",
+        "raw": "SCELTA: B\nMOTIVO: Il testo B scorre in modo più colloquiale e idiomatico (\"ne abbiano fatto un circo\", \"dal suo salotto\", \"palcoscenico per un selfie\"), con un ritmo che alterna frasi"
+      },
+      {
+        "tag": "text1_humanized run1 A=hum/B=raw",
+        "choice": "A",
+        "motivo": "A suona più naturale: ha un ritmo più serrato e idiomatico (\"Peccato che\", \"salotto\", \"palcoscenico\"), con frasi brevi che alternano tono polemico e riflessivo. B è più lenta e iper-formale, con perifrasi ridondanti (\"in termini di\", \"di significato e potenziale rilevanza scientifica\") e un finale stonato (\"postazione\").",
+        "finish": "stop",
+        "raw": "SCELTA: A\nMOTIVO: A suona più naturale: ha un ritmo più serrato e idiomatico (\"Peccato che\", \"salotto\", \"palcoscenico\"), con frasi brevi che alternano tono polemico e riflessivo. B è più lenta e iper-formale, con perifrasi ridondanti (\"in termini di\", \"di significato e potenziale rilevanza scientifica\") e un finale stonato (\"postazione\")."
+      }
+    ]
+  },
+  {
+    "pair": "text2_humanized",
+    "results": [
+      {
+        "tag": "text2_humanized run1 A=raw/B=hum",
+        "choice": "B",
+        "motivo": "B scorre con un ritmo più giornalistico e meno scolastico: alterna frasi brevi e incisive a periodi più lunghi, senza cadenze troppo teatrali. Le scelte lessicali sono più dirette e meno affettate, mentre A suona più dotta e un po’ pesante, con costruzioni come “non è tanto… quanto” e “ecco la questione centrale” che appesantiscono il discorso.",
+        "finish": "stop",
+        "raw": "SCELTA: B\nMOTIVO: B scorre con un ritmo più giornalistico e meno scolastico: alterna frasi brevi e incisive a periodi più lunghi, senza cadenze troppo teatrali. Le scelte lessicali sono più dirette e meno affettate, mentre A suona più dotta e un po’ pesante, con costruzioni come “non è tanto… quanto” e “ecco la questione centrale” che appesantiscono il discorso."
+      },
+      {
+        "tag": "text2_humanized run1 A=hum/B=raw",
+        "choice": "A",
+        "motivo": "Il testo A ha un ritmo più serrato e idiomatico, con cadenze da giornalista (\"da una parte... dall'altra\", \"La storia insegna\") che scorrono con naturalezza. Il testo B, pur corretto, suona più costruito e prudente, con formule come \"ecco la questione centrale\", \"quantomeno cauto\" e \"nel contesto italiano\" che lo rendono meno umano.",
+        "finish": "stop",
+        "raw": "SCELTA: A\nMOTIVO: Il testo A ha un ritmo più serrato e idiomatico, con cadenze da giornalista (\"da una parte... dall'altra\", \"La storia insegna\") che scorrono con naturalezza. Il testo B, pur corretto, suona più costruito e prudente, con formule come \"ecco la questione centrale\", \"quantomeno cauto\" e \"nel contesto italiano\" che lo rendono meno umano."
+      }
+    ]
+  }
+]
